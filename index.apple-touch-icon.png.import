@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8njg1xciv5yw"
-path="res://.godot/imported/index.apple-touch-icon.png-a59046fd28b902054d2f147fa44c3193.ctex"
+uid="uid://bn8htk1l5ehra"
+path="res://.godot/imported/index.apple-touch-icon.png-dcd2c094bfa3f769157f6f2ba930cc56.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://build/godot-dlb-test.io/index.apple-touch-icon.png"
-dest_files=["res://.godot/imported/index.apple-touch-icon.png-a59046fd28b902054d2f147fa44c3193.ctex"]
+source_file="res://build/index.apple-touch-icon.png"
+dest_files=["res://.godot/imported/index.apple-touch-icon.png-dcd2c094bfa3f769157f6f2ba930cc56.ctex"]
 
 [params]
 
